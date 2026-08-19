@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_metadata_librefs",
+  "source_file": "get_metadata_librefs.sas",
+  "source_blob_sha": "a3565ba73d01ff6cb2b629979d26e9be22f487dc",
+  "source_commit": "e2e91d38d8d0d6e624a8af0d3e652042b303a839",
+  "notes": "Flat do-while enumeration of SASLibrary metadata objects, reading each one's Libref attribute and outputting on success. metadata_getnobj/metadata_getattr require a live Metadata Server Jenner reports as unavailable, so the enumeration and attribute read were swapped for a small _temporary_ array of (uri, libref) pairs; the loop counter and conditional-output logic are the author's unmodified. Produces 4 rows / 2 cols (uri, libref), verified reproducible across two POSTs. get_metadata_tables.sas uses the identical flat-enumeration pattern against a different metadata object type (PhysicalTable) and was not bundled separately to keep bundle diversity (one bundle per technique)."
+}

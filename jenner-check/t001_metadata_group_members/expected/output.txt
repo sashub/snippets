@@ -1,0 +1,9 @@
+
+GroupId          GroupName  Group_or_Role                   GroupDesc  MemberName  MemberType
+-------  -----------------  -------------  --------------------------  ----------  ----------
+G003     ReadOnlyUsers      IdentityGroup  Read-only access group      dave        Person
+G002     ReportingTeam      IdentityGroup  Reporting group             bob         Person
+G002     ReportingTeam      IdentityGroup  Reporting group             carol       Person
+G001     SASAdministrators  IdentityGroup  Full metadata admin rights  alice       Person
+G001     SASAdministrators  IdentityGroup  Full metadata admin rights  sasadm      Person
+
