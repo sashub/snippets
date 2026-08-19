@@ -1,0 +1,10 @@
+
+            tree_path   uri  TreeType
+---------------------  ----  --------
+/Products              F001  Folder
+/Products/Archive      F006  Folder
+/Products/Shared Data  F005  Folder
+/Reports               F002  Folder
+/Reports/Q1            F003  Folder
+/Reports/Q2            F004  Folder
+

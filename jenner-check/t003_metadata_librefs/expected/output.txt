@@ -1,0 +1,8 @@
+
+        uri    libref
+-----------  --------
+A5X1.LB0004  ARCHIVE
+A5X1.LB0001  SASDATA
+A5X1.LB0002  SASHELP
+A5X1.LB0003  WAREHOUS
+

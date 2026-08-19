@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T04:18:40Z",
+  "_captured_run_id": "r_12360eca77f740b7b04b779eeaee7df5",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.libraries (4 rows, 2 columns).",
+    "NOTE: PROC SORT statement used.",
+    "NOTE: PROC PRINT completed: 4 observations printed, 2 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

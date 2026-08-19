@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_metadata_folders",
+  "source_file": "get_metadata_folders.sas",
+  "source_blob_sha": "428be9fda695d312fce7022442e08fc5b9544c43",
+  "source_commit": "e2e91d38d8d0d6e624a8af0d3e652042b303a839",
+  "notes": "Walks SAS Metadata Server folders and climbs each folder's ParentTree to build a full path string via strip(parent_name)||'/'||strip(tree_path). metadata_getnobj/metadata_getnasn/metadata_getattr require a live Metadata Server Jenner reports as unavailable, so the folder enumeration and parent-tree walk were swapped for a small _temporary_ array of (name, parent index) pairs; the path-building concatenation loop is the author's logic unmodified. Produces 6 rows / 3 cols (tree_path, uri, TreeType), correctly nested paths, verified reproducible across two POSTs."
+}

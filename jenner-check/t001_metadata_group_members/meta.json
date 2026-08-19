@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_metadata_group_members",
+  "source_file": "get_metadata_group_members",
+  "source_blob_sha": "aeb52dba86ba47bb2a2580b3d117ff041ce52290",
+  "source_commit": "e2e91d38d8d0d6e624a8af0d3e652042b303a839",
+  "notes": "Nested group/member enumeration over SAS Metadata Server IdentityGroup objects, building a groupmembers dataset via ATTRIB-declared variables, call missing() resets, and two nested do-while iterators with an else-output branch for groups with no members. metadata_getnobj/metadata_getnasn/metadata_getattr require a live Metadata Server Jenner reports as unavailable, so the group and member enumeration were swapped for small _temporary_ arrays (group catalog + a group-index/member map); the ATTRIB block, call missing() resets, nested loop structure and output logic are the author's unmodified. Produces 5 rows / 6 cols, correctly grouped and sorted, verified reproducible across two POSTs. Note: the author's original in-loop '* comment ;' style comments were rewritten to '/* */' block-comment style, because an asterisk-semicolon comment placed inside a DO block trips an already-filed Jenner parser bug (spurious _NULL_ column) unrelated to this repo; see run notes."
+}

@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T04:22:56Z",
+  "_captured_run_id": "r_ac9f2607483f4c46a0b295c6c0f9e311",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote groupmembers (5 rows, 6 columns).",
+    "NOTE: PROC SORT statement used.",
+    "NOTE: PROC PRINT completed: 5 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
